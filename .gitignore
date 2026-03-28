@@ -1,0 +1,8 @@
+# Dependencias de Node.js
+node_modules/
+
+# Logs de npm
+npm-debug.log*
+
+# Variables de entorno
+.env
